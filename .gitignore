@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.db
+*.db-*
+data/
+logs/
+credentials.json
+panel-credentials.txt
+*.before-*
+*.update.tmp
+app.py.remote-original

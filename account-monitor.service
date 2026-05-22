@@ -1,0 +1,17 @@
+[Unit]
+Description=Sub2API Account Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=ACCOUNT_MONITOR_BASE=/opt/account-monitor
+Environment=ACCOUNT_MONITOR_HOST=127.0.0.1
+Environment=ACCOUNT_MONITOR_PORT=18089
+WorkingDirectory=/opt/account-monitor
+ExecStart=/usr/bin/python3 /opt/account-monitor/app.py --serve
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
