@@ -1,5 +1,5 @@
 {
   "version": "1.1.0",
-  "app_url": "https://raw.githubusercontent.com/songjiaaa/sub2api-account-monitor/main/app.py",
+  "app_url": "https://raw.githubusercontent.com/SongJaaaaaa/sub2api-account-monitor/main/app.py",
   "notes": "添加面板版本号、更新检测和点击版本号自更新能力；保留账号监控、监控记录、操作日志的定时刷新功能。"
 }

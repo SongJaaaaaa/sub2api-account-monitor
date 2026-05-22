@@ -52,7 +52,7 @@ ACCOUNT_MONITOR_BASE=/opt/account-monitor python3 app.py --serve
 ```json
 {
   "version": "1.1.0",
-  "app_url": "https://raw.githubusercontent.com/songjiaaa/sub2api-account-monitor/main/app.py",
+  "app_url": "https://raw.githubusercontent.com/SongJaaaaaa/sub2api-account-monitor/main/app.py",
   "notes": "更新说明"
 }
 ```
@@ -78,7 +78,7 @@ git commit -m "Initial release"
 gh repo create sub2api-account-monitor --public --source . --remote origin --push
 ```
 
-如果仓库名或用户名不是 `songjiaaa/sub2api-account-monitor`，请同步修改：
+如果仓库名或用户名不是 `SongJaaaaaa/sub2api-account-monitor`，请同步修改：
 
 - `APP_VERSION` 附近的 `DEFAULT_UPDATE_MANIFEST_URL`
 - `version.json` 里的 `app_url`

@@ -32,7 +32,7 @@ CREDENTIALS_PATH = BASE_DIR / "credentials.json"
 PLAINTEXT_CREDENTIALS_PATH = BASE_DIR / "panel-credentials.txt"
 APP_PATH = Path(__file__).resolve()
 APP_VERSION = "1.1.0"
-DEFAULT_UPDATE_MANIFEST_URL = "https://raw.githubusercontent.com/songjiaaa/sub2api-account-monitor/main/version.json"
+DEFAULT_UPDATE_MANIFEST_URL = "https://raw.githubusercontent.com/SongJaaaaaa/sub2api-account-monitor/main/version.json"
 
 DEFAULT_SUB2API_URL = "http://127.0.0.1:8080"
 DEFAULT_POLL_SECONDS = 300
